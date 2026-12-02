@@ -1,15 +1,15 @@
 {
   "site": "https://bespalovamarianna.ru",
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "svidaniya-ne-perehodyat-v-otnosheniya",
       "title": "Почему свидания не переходят в отношения: семь причин и что с этим делать",
+      "url": "https://bespalovamarianna.ru/blog/svidaniya-ne-perehodyat-v-otnosheniya/",
       "date": "2026-12-02"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "partner-ne-slyshit-i-otdalyaetsya",
       "title": "Партнёр не слышит и отдаляется: что делать, если вас игнорируют",
