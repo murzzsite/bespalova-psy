@@ -1,7 +1,16 @@
 {
   "site": "https://bespalovamarianna.ru",
-  "updated": "2026-12-07",
-  "awaiting": [],
+  "updated": "2026-12-08",
+  "awaiting": [
+    {
+      "slug": "kak-govorit-net-v-otnosheniyah",
+      "path": "articles/kak-govorit-net-v-otnosheniyah.md",
+      "title": "Как говорить «нет» в отношениях и не разрушать близость",
+      "description": "Как говорить «нет» в отношениях: почему отказывать трудно, какие фразы помогают, как услышать потребности партнёра и свои и когда нужен психолог.",
+      "reading_time": "3 мин чтения",
+      "preview_url": "https://bespalovamarianna.ru/blog/preview/a066aee2c1db/kak-govorit-net-v-otnosheniyah/"
+    }
+  ],
   "scheduled": [],
   "published": [
     {
