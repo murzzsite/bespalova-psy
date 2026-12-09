@@ -1,15 +1,15 @@
 {
   "site": "https://bespalovamarianna.ru",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "kak-govorit-net-v-otnosheniyah",
       "title": "Как говорить «нет» в отношениях и не разрушать близость",
+      "url": "https://bespalovamarianna.ru/blog/kak-govorit-net-v-otnosheniyah/",
       "date": "2026-12-09"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "svidaniya-ne-perehodyat-v-otnosheniya",
       "title": "Почему свидания не переходят в отношения: семь причин и что с этим делать",
