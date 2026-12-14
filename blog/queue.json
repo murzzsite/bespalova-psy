@@ -1,7 +1,32 @@
 {
   "site": "https://bespalovamarianna.ru",
   "updated": "2026-12-14",
-  "awaiting": [],
+  "awaiting": [
+    {
+      "slug": "posle-rasstavaniya-ne-povtorit-scenarij",
+      "path": "articles/posle-rasstavaniya-ne-povtorit-scenarij.md",
+      "title": "Как пережить расставание и не повторить тот же сценарий в новых отношениях",
+      "description": "Расставание позади, а страх, что всё повторится, остался? Как прожить этот период, разобрать прошлые отношения без самообвинения и выбирать иначе.",
+      "reading_time": "5 мин чтения",
+      "preview_url": "https://bespalovamarianna.ru/blog/preview/b272690a6c02/posle-rasstavaniya-ne-povtorit-scenarij/"
+    },
+    {
+      "slug": "razgovor-o-budushchem-otnoshenij",
+      "path": "articles/razgovor-o-budushchem-otnoshenij.md",
+      "title": "Как начать разговор о будущем отношений и не превратить его в ультиматум",
+      "description": "Встречаетесь, а куда всё идёт, непонятно? Разбираем, когда и как поговорить о будущем без давления, какие фразы помогают и как понять полученный ответ.",
+      "reading_time": "5 мин чтения",
+      "preview_url": "https://bespalovamarianna.ru/blog/preview/5e5e03b05609/razgovor-o-budushchem-otnoshenij/"
+    },
+    {
+      "slug": "trevoga-v-nachale-otnoshenij",
+      "path": "articles/trevoga-v-nachale-otnoshenij.md",
+      "title": "Тревога в начале отношений: что делать, когда долго нет сообщений",
+      "description": "Ждёте сообщения и не можете заняться делами? Разбираем, откуда берётся тревога в начале отношений, как не действовать на эмоциях и что проверить в себе.",
+      "reading_time": "5 мин чтения",
+      "preview_url": "https://bespalovamarianna.ru/blog/preview/42552c2e339a/trevoga-v-nachale-otnoshenij/"
+    }
+  ],
   "scheduled": [],
   "published": [
     {
