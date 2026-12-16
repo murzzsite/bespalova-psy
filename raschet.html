@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Расчёт от вашей цены: 3 000 ₽</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#1c1b20;font:17px/1.6 Inter,system-ui,sans-serif;overflow-wrap:anywhere}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+h1{font-family:'Playfair Display',serif;font-size:clamp(28px,7vw,42px);line-height:1.12;margin:0 0 14px;color:#5e3d74}
+section{border-top:3px solid #5e3d74;padding:22px 0 6px;margin-top:30px}
+h2{font-family:'Playfair Display',serif;font-size:21px;line-height:1.3;margin:0} .where{margin:0 0 6px;color:#5e3d74;font-weight:700}
+pre{white-space:pre-wrap;font:inherit;margin:14px 0}
+li{margin:0 0 8px} ol,ul{padding-left:22px}
+button,.btn{display:inline-block;border:0;border-radius:10px;background:#5e3d74;color:#fff;font:600 15px Inter,system-ui,sans-serif;padding:11px 18px;cursor:pointer;text-decoration:none;margin:0 8px 8px 0}
+a{color:#5e3d74} .btn{color:#fff}
+img{display:block;max-width:100%;max-height:420px;border-radius:14px;margin:18px 0 10px}
+.note{background:#f6f5f8;border-radius:12px;padding:14px 16px;font-size:15.5px}
+a.home{display:inline-block;margin-top:36px}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{border-bottom:1px solid #e6dce9;padding:8px 4px;text-align:left}td:last-child,th:last-child{text-align:right;white-space:nowrap}
+input{width:100%;max-width:120px;font:inherit;padding:8px;border:1px solid #bfaecb;border-radius:8px;background:#fff;color:inherit}
+label{display:block;margin:12px 0;font-weight:600}label input{display:block;max-width:220px;margin-top:4px}
+.res{font-weight:700;color:#5e3d74;min-height:1.6em}
+</style></head><body><main>
+<h1>Расчёт от вашей цены: 3 000 ₽ за сессию</h1><p>Здесь только ваша цена из брифа: сессия 1,5 часа стоит 3 000 ₽, онлайн и очно. Аренда кабинета оплачивается отдельно и в выручку не входит. Сколько сессий проводить и какую выручку планировать, решаете вы: впишите свои числа прямо в клетки.</p>
+<section><h2>Сколько даёт одна, две, три сессии в неделю</h2><p>В месяце для простоты считаем 4 недели.</p>
+<table><tr><th>Сессий в неделю</th><th>Сессий в месяц</th><th>Выручка</th></tr>
+<tr><td>1</td><td>4</td><td>12 000 ₽</td></tr><tr><td>2</td><td>8</td><td>24 000 ₽</td></tr><tr><td>3</td><td>12</td><td>36 000 ₽</td></tr><tr><td>5</td><td>20</td><td>60 000 ₽</td></tr></table></section>
+<section><h2>Ваша цель</h2>
+<label>Какую выручку в месяц вы хотите, ₽<input id="goal" type="number" min="0" inputmode="numeric"></label>
+<p class="res" id="need"></p>
+<label>Из 10 написавших сколько у вас доходят до сессии<input id="conv" type="number" min="0" max="10" inputmode="numeric"></label>
+<p class="res" id="leads"></p>
+<p class="note">Если пока не знаете, оставьте второе поле пустым и заполните через месяц по своим записям.</p></section>
+<section><h2>План и факт на 12 месяцев</h2><p>Впишите, сколько сессий планируете и сколько провели. Цифры сохраняются в этом браузере.</p>
+<table id="t"><tr><th>Месяц</th><th>План, сессий</th><th>Факт, сессий</th><th>Выручка: план / факт</th></tr></table>
+<button type="button" onclick="print()">Сохранить в PDF или распечатать</button></section>
+<script>
+(function(){
+var P=3000,K='raschet',s={};try{s=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+var t=document.getElementById('t');
+['январь','февраль','март','апрель','май','июнь','июль','август','сентябрь','октябрь','ноябрь','декабрь'].forEach(function(m,i){
+var r=t.insertRow();r.insertCell().textContent=m;
+['p','f'].forEach(function(k){var x=document.createElement('input');x.type='number';x.min=0;x.id=k+i;x.setAttribute('aria-label',(k=='p'?'План, ':'Факт, ')+m);r.insertCell().appendChild(x)});
+r.insertCell().id='s'+i});
+function v(id){return Math.max(0,+document.getElementById(id).value||0)}
+function rub(n){return n.toLocaleString('ru-RU')+' ₽'}
+function calc(){
+var g=v('goal'),n=Math.ceil(g/P),c=Math.min(10,v('conv'));
+document.getElementById('need').textContent=g?'Нужно сессий в месяц: '+n+' (около '+Math.ceil(n/4)+' в неделю)':'';
+document.getElementById('leads').textContent=g&&c?'Нужно обращений в месяц: около '+Math.ceil(n*10/c):'';
+for(var i=0;i<12;i++)document.getElementById('s'+i).textContent=rub(v('p'+i)*P)+' / '+rub(v('f'+i)*P);
+}
+document.querySelectorAll('input').forEach(function(x){if(s[x.id])x.value=s[x.id];x.oninput=function(){s[x.id]=x.value;try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}calc()}});
+calc();
+})();
+</script>
+<a class="home" href="./">На сайт</a>
+</main>
+<script>
+document.querySelectorAll('button[data-c]').forEach(function(b){b.onclick=function(){var t=b.closest('section').querySelector('pre').textContent;navigator.clipboard.writeText(t).then(function(){b.textContent='Скопировано'})}});
+</script></body></html>
